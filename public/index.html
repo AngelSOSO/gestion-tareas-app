@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestión de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    
+    <div class="tabs">
+  <button onclick="cambiarVista('hoy')" class="tab">Hoy</button>
+  <button onclick="cambiarVista('semana')" class="tab">Semana</button>
+  <button onclick="cambiarVista('mes')" class="tab">Mes</button>
+</div>
+
+
+    <main class="content">
+      <h1>Gestión de Tareas</h1>
+
+      <form id="form-tarea">
+        <input type="text" id="titulo" placeholder="Nueva tarea" required>
+        <input type="date" id="fecha" required>
+
+        <select id="prioridad">
+          <option value="baja">Baja</option>
+          <option value="media" selected>Media</option>
+          <option value="alta">Alta</option>
+        </select>
+
+        <button type="submit">Agregar</button>
+      </form>
+
+      <ul id="lista-tareas"></ul>
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
